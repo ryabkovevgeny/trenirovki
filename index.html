@@ -250,14 +250,19 @@
                 <div class="form-group">
                     <label>Основная цель (можно выбрать несколько) <span class="required">*</span></label>
                     <div class="checkbox-group">
-                        <label><input type="checkbox" name="goal" value="weight_loss"> Похудение</label>
-                        <label><input type="checkbox" name="goal" value="muscle_tone"> Укрепление мышц, повышение тонуса</label>
-                        <label><input type="checkbox" name="goal" value="endurance"> Улучшение выносливости</label>
-                        <label><input type="checkbox" name="goal" value="flexibility"> Повышение гибкости</label>
-                        <label><input type="checkbox" name="goal" value="posture"> Улучшение осанки</label>
-                        <label><input type="checkbox" name="goal" value="stress_relief"> Снятие стресса</label>
+                        <label><input type="checkbox" name="goal" value="Похудение"> Похудение</label>
+                        <label><input type="checkbox" name="goal" value="Укрепление мышц"> Укрепление мышц, повышение тонуса</label>
+                        <label><input type="checkbox" name="goal" value="Выносливость"> Улучшение выносливости</label>
+                        <label><input type="checkbox" name="goal" value="Гибкость"> Повышение гибкости</label>
+                        <label><input type="checkbox" name="goal" value="Осанка"> Улучшение осанки</label>
+                        <label><input type="checkbox" name="goal" value="Снятие стресса"> Снятие стресса</label>
                     </div>
                     <div class="error" id="goal-error">Пожалуйста, выберите хотя бы одну цель</div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="weight_goal">Если цель - похудение, укажите желаемый результат</label>
+                    <textarea id="weight_goal" name="weight_goal" placeholder="Например: похудеть на 5 кг, убрать живот и бока"></textarea>
                 </div>
                 
                 <div class="btn-container">
@@ -285,8 +290,8 @@
                 <div class="form-group">
                     <label>Есть ли у вас хронические заболевания, травмы или проблемы со здоровьем? <span class="required">*</span></label>
                     <div class="radio-group">
-                        <label><input type="radio" name="health_issues" value="no" required> Нет</label>
-                        <label><input type="radio" name="health_issues" value="yes"> Да</label>
+                        <label><input type="radio" name="health_issues" value="Нет" required> Нет</label>
+                        <label><input type="radio" name="health_issues" value="Да"> Да</label>
                     </div>
                     <div class="error" id="health_issues-error">Пожалуйста, выберите ответ</div>
                 </div>
@@ -299,10 +304,10 @@
                 <div class="form-group">
                     <label>Оцените свой текущий уровень физической подготовки <span class="required">*</span></label>
                     <div class="radio-group">
-                        <label><input type="radio" name="fitness_level" value="beginner" required> Новичок</label>
-                        <label><input type="radio" name="fitness_level" value="elementary"> Начальный уровень</label>
-                        <label><input type="radio" name="fitness_level" value="intermediate"> Средний уровень</label>
-                        <label><input type="radio" name="fitness_level" value="advanced"> Выше среднего</label>
+                        <label><input type="radio" name="fitness_level" value="Новичок" required> Новичок</label>
+                        <label><input type="radio" name="fitness_level" value="Начальный уровень"> Начальный уровень</label>
+                        <label><input type="radio" name="fitness_level" value="Средний уровень"> Средний уровень</label>
+                        <label><input type="radio" name="fitness_level" value="Выше среднего"> Выше среднего</label>
                     </div>
                     <div class="error" id="fitness_level-error">Пожалуйста, выберите ваш уровень подготовки</div>
                 </div>
@@ -320,9 +325,9 @@
                 <div class="form-group">
                     <label>Какова ваша обычная дневная активность? <span class="required">*</span></label>
                     <div class="radio-group">
-                        <label><input type="radio" name="activity_level" value="sedentary" required> Сидячий образ жизни</label>
-                        <label><input type="radio" name="activity_level" value="moderate"> Умеренная активность</label>
-                        <label><input type="radio" name="activity_level" value="active"> Высокая активность</label>
+                        <label><input type="radio" name="activity_level" value="Сидячий образ жизни" required> Сидячий образ жизни</label>
+                        <label><input type="radio" name="activity_level" value="Умеренная активность"> Умеренная активность</label>
+                        <label><input type="radio" name="activity_level" value="Высокая активность"> Высокая активность</label>
                     </div>
                     <div class="error" id="activity_level-error">Пожалуйста, выберите уровень активности</div>
                 </div>
@@ -330,10 +335,10 @@
                 <div class="form-group">
                     <label>Как вы питаетесь? <span class="required">*</span></label>
                     <div class="radio-group">
-                        <label><input type="radio" name="diet" value="healthy" required> Придерживаюсь ПП</label>
-                        <label><input type="radio" name="diet" value="moderate"> Есть основы, но иногда позволяю себе сладкое/вредное</label>
-                        <label><input type="radio" name="diet" value="irregular"> Питаюсь как придется</label>
-                        <label><input type="radio" name="diet" value="specific"> Соблюдаю определенную диету</label>
+                        <label><input type="radio" name="diet" value="Придерживаюсь ПП" required> Придерживаюсь ПП</label>
+                        <label><input type="radio" name="diet" value="Есть основы питания"> Есть основы, но иногда позволяю себе сладкое/вредное</label>
+                        <label><input type="radio" name="diet" value="Питаюсь как придется"> Питаюсь как придется</label>
+                        <label><input type="radio" name="diet" value="Соблюдаю определенную диету"> Соблюдаю определенную диету</label>
                     </div>
                     <div class="error" id="diet-error">Пожалуйста, выберите вариант питания</div>
                 </div>
@@ -342,10 +347,10 @@
                     <label for="training_frequency">Сколько раз в неделю вы готовы тренироваться? <span class="required">*</span></label>
                     <select id="training_frequency" name="training_frequency" required>
                         <option value="">-- Выберите вариант --</option>
-                        <option value="2">2 раза</option>
-                        <option value="3">3 раза</option>
-                        <option value="4">4 раза</option>
-                        <option value="5">5 и более раз</option>
+                        <option value="2 раза в неделю">2 раза</option>
+                        <option value="3 раза в неделю">3 раза</option>
+                        <option value="4 раза в неделю">4 раза</option>
+                        <option value="5 и более раз в неделю">5 и более раз</option>
                     </select>
                     <div class="error" id="training_frequency-error">Пожалуйста, выберите частоту тренировок</div>
                 </div>
@@ -363,21 +368,21 @@
                 <div class="form-group">
                     <label>Какое оборудование у вас есть дома? (можно выбрать несколько)</label>
                     <div class="checkbox-group">
-                        <label><input type="checkbox" name="equipment" value="none"> Свой вес (никакого инвентаря)</label>
-                        <label><input type="checkbox" name="equipment" value="basic"> Базовый инвентарь (гантели, резинки)</label>
-                        <label><input type="checkbox" name="equipment" value="additional"> Дополнительное оборудование</label>
-                        <label><input type="checkbox" name="equipment" value="cardio"> Кардио-тренажеры</label>
+                        <label><input type="checkbox" name="equipment" value="Свой вес"> Свой вес (никакого инвентаря)</label>
+                        <label><input type="checkbox" name="equipment" value="Базовый инвентарь"> Базовый инвентарь (гантели, резинки)</label>
+                        <label><input type="checkbox" name="equipment" value="Дополнительное оборудование"> Дополнительное оборудование</label>
+                        <label><input type="checkbox" name="equipment" value="Кардио-тренажеры"> Кардио-тренажеры</label>
                     </div>
                 </div>
                 
                 <div class="form-group">
                     <label>Какие типы тренировок вам нравятся? (можно выбрать несколько)</label>
                     <div class="checkbox-group">
-                        <label><input type="checkbox" name="preferred_training" value="strength"> Силовые</label>
-                        <label><input type="checkbox" name="preferred_training" value="cardio"> Кардио-тренировки</label>
-                        <label><input type="checkbox" name="preferred_training" value="low_impact"> Низкоударные</label>
-                        <label><input type="checkbox" name="preferred_training" value="hiit"> HIIT</label>
-                        <label><input type="checkbox" name="preferred_training" value="yoga"> Йога/Пилатес</label>
+                        <label><input type="checkbox" name="preferred_training" value="Силовые"> Силовые</label>
+                        <label><input type="checkbox" name="preferred_training" value="Кардио"> Кардио-тренировки</label>
+                        <label><input type="checkbox" name="preferred_training" value="Низкоударные"> Низкоударные</label>
+                        <label><input type="checkbox" name="preferred_training" value="HIIT"> HIIT</label>
+                        <label><input type="checkbox" name="preferred_training" value="Йога/Пилатес"> Йога/Пилатес</label>
                     </div>
                 </div>
                 
@@ -394,11 +399,11 @@
                 <div class="form-group">
                     <label>Какие зоны вы хотите проработать в первую очередь? (можно выбрать несколько)</label>
                     <div class="checkbox-group">
-                        <label><input type="checkbox" name="target_areas" value="buttocks"> Ягодицы и бёдра</label>
-                        <label><input type="checkbox" name="target_areas" value="abs"> Пресс и талия</label>
-                        <label><input type="checkbox" name="target_areas" value="arms"> Руки</label>
-                        <label><input type="checkbox" name="target_areas" value="back"> Спина и осанка</label>
-                        <label><input type="checkbox" name="target_areas" value="whole_body"> Всё тело равномерно</label>
+                        <label><input type="checkbox" name="target_areas" value="Ягодицы и бёдра"> Ягодицы и бёдра</label>
+                        <label><input type="checkbox" name="target_areas" value="Пресс и талия"> Пресс и талия</label>
+                        <label><input type="checkbox" name="target_areas" value="Руки"> Руки</label>
+                        <label><input type="checkbox" name="target_areas" value="Спина и осанка"> Спина и осанка</label>
+                        <label><input type="checkbox" name="target_areas" value="Всё тело равномерно"> Всё тело равномерно</label>
                     </div>
                 </div>
                 
@@ -520,7 +525,7 @@
                     document.getElementById('health_issues-error').style.display = 'none';
                     
                     // Show health details if needed
-                    if (healthIssues.value === 'yes') {
+                    if (healthIssues.value === 'Да') {
                         document.getElementById('healthDetails').style.display = 'block';
                     } else {
                         document.getElementById('healthDetails').style.display = 'none';
@@ -579,7 +584,7 @@
         // Toggle health details based on selection
         document.querySelectorAll('input[name="health_issues"]').forEach(radio => {
             radio.addEventListener('change', function() {
-                if (this.value === 'yes') {
+                if (this.value === 'Да') {
                     document.getElementById('healthDetails').style.display = 'block';
                 } else {
                     document.getElementById('healthDetails').style.display = 'none';
@@ -614,7 +619,8 @@
             message += `<b>Основная информация:</b>\n`;
             message += `Имя: ${data.name}\n`;
             message += `Возраст: ${data.age}\n`;
-            message += `Цели: ${Array.isArray(data.goal) ? data.goal.join(', ') : data.goal}\n\n`;
+            message += `Цели: ${Array.isArray(data.goal) ? data.goal.join(', ') : data.goal}\n`;
+            if (data.weight_goal) message += `Цель по весу: ${data.weight_goal}\n\n`;
             
             message += `<b>Данные о здоровье:</b>\n`;
             message += `Рост: ${data.height} см\n`;
